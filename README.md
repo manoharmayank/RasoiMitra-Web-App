@@ -1,337 +1,429 @@
 # 🍲 RasoiMitra - Smart Recipe Companion
 
-A modern, interactive web application for discovering recipes with detailed nutritional information, step-by-step cooking instructions, and video tutorials. Built with a clean architecture featuring a Node.js backend and vanilla JavaScript frontend.
+A modern, interactive web application for discovering recipes with detailed nutritional information, step-by-step cooking instructions, and video tutorials.
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-RasoiMitra-ff6a88?style=for-the-badge&logo=github)](https://github.com/nirnit-13/RasoiMitra-Web-App)
+RasoiMitra helps users explore recipes, understand nutritional information, watch cooking tutorials, and save their favorite dishes in one place.
+
+<div align="center">
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://rasoi-mitra-web-app.vercel.app)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/manohar-mayank/RasoiMitra-Web-App)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+</div>
+
+## 🌐 Live Demo
+
+Explore the deployed application:
+
+👉 [Visit RasoiMitra](https://rasoi-mitra-web-app.vercel.app)
 
 ## ✨ Features
 
 ### 🎨 User Interface
-- **Interactive Landing Page**: Animated welcome screen with floating food emojis
-- **Responsive Design**: Seamless experience across desktop, tablet, and mobile devices
-- **Hidden Scrollbars**: Clean, modern scrolling experience
-- **Sticky Navigation**: Back button stays accessible while scrolling
+
+- Interactive landing page with animated floating food emojis
+- Responsive design for desktop, tablet, and mobile devices
+- Clean and modern recipe-focused interface
+- Smooth transitions and hover animations
+- Sticky navigation and accessible back navigation
+- Separate pages for browsing, searching, viewing details, and managing liked recipes
 
 ### 🔍 Recipe Discovery
-- **Browse Popular Recipes**: Explore trending and popular dishes
-- **Smart Search**: Find recipes by name, ingredients, or cuisine
-- **Recipe Cards**: Beautiful, interactive cards with hover effects
-- **Detailed Recipe View**: Complete information including ingredients, instructions, and nutrition
+
+- Browse popular recipes
+- Search recipes by name, ingredients, or cuisine
+- Display recipes through interactive recipe cards
+- View complete recipe details
+- Explore ingredients and step-by-step cooking instructions
 
 ### 📊 Nutritional Information
-Comprehensive nutrition data for every recipe:
-- Calories, Protein, Carbs, Fat
-- Fiber, Sugar, Sodium, Cholesterol
-- Saturated Fat, Potassium
-- Vitamins (A, B6, C)
-- Minerals (Calcium, Iron, Magnesium)
+
+The application provides nutritional information such as:
+
+- Calories
+- Protein
+- Carbohydrates
+- Fat
+- Fiber
+- Sugar
+- Sodium
+- Cholesterol
+- Saturated Fat
+- Potassium
+- Vitamins and minerals
 
 ### 🎥 Video Tutorials
-- **Embedded YouTube Videos**: Watch cooking tutorials directly on the site
-- **Smart Video Selection**: Algorithm picks the most relevant cooking video
-- **Responsive Video Player**: Optimized viewing on all devices
+
+- Embedded YouTube cooking tutorials
+- Smart video selection based on the recipe
+- Responsive video player
+- Watch cooking instructions directly from the recipe details page
 
 ### ❤️ Personalization
-- **Like/Unlike Recipes**: Save your favorite recipes with a heart icon
-- **Liked Recipes Page**: View all your saved recipes in one place
-- **Persistent Storage**: Backend stores your preferences during the session
+
+- Like and unlike recipes
+- Save favorite recipes
+- View all liked recipes on a separate page
+- Store liked recipe preferences through the backend during the session
 
 ## 🛠️ Technology Stack
 
 ### Frontend
-- **HTML5**: Semantic markup
-- **CSS3**: Custom animations, gradients, and responsive design
-- **Vanilla JavaScript**: No frameworks, pure ES6+
-- **Google Fonts**: Poppins font family
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Responsive Design
+- CSS Animations and Transitions
+- Google Fonts
 
 ### Backend
-- **Node.js**: JavaScript runtime
-- **Express.js**: Web application framework
-- **CORS**: Cross-origin resource sharing
-- **dotenv**: Environment variable management
 
-### APIs
-- **Spoonacular API**: Recipe data and nutritional information
-- **YouTube Data API v3**: Video tutorials
-- **API Ninjas**: Additional nutritional data (backup)
+- Node.js
+- Express.js
+- REST APIs
+- CORS
+- dotenv
+
+### External APIs
+
+- [Spoonacular API](https://spoonacular.com/food-api) — Recipe data and nutritional information
+- [YouTube Data API v3](https://developers.google.com/youtube/v3) — Cooking video tutorials
+- [API Ninjas](https://api-ninjas.com/) — Additional nutritional data
 
 ## 📁 Project Structure
 
-```
-rasoimitra/
+```text
+RasoiMitra-Web-App/
 ├── backend/
-│   ├── server.js           # Express server with API endpoints
-│   ├── package.json        # Node.js dependencies
-│   ├── .env               # API keys (not committed to Git)
-│   └── .gitignore         # Git ignore rules
+│   ├── server.js
+│   ├── package.json
+│   ├── .env
+│   └── .gitignore
+│
 ├── frontend/
-│   ├── index.html         # Landing page
-│   ├── home.html          # Main recipes page
-│   ├── search-results.html # Search results page
-│   ├── recipe-details.html # Individual recipe page
-│   ├── liked-recipes.html  # Saved recipes page
+│   ├── index.html
+│   ├── home.html
+│   ├── search-results.html
+│   ├── recipe-details.html
+│   ├── liked-recipes.html
+│   │
 │   ├── css/
-│   │   ├── index.css      # Landing page styles
-│   │   ├── common.css     # Shared styles (navbar, buttons)
-│   │   ├── home.css       # Home page styles
+│   │   ├── index.css
+│   │   ├── common.css
+│   │   ├── home.css
 │   │   ├── search-results.css
 │   │   ├── recipe-details.css
 │   │   └── liked-recipes.css
+│   │
 │   ├── js/
-│   │   ├── index.js       # Landing page interactions
-│   │   ├── home.js        # Home page logic
+│   │   ├── index.js
+│   │   ├── home.js
 │   │   ├── search-results.js
 │   │   ├── recipe-details.js
 │   │   └── liked-recipes.js
+│   │
 │   └── images/
 │       └── rasoimitra-logo.png
+│
 └── README.md
 ```
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js (v14 or higher)
-- npm (comes with Node.js)
+
+Make sure the following are installed:
+
+- Node.js version 14 or higher
+- npm
 - Spoonacular API key
 - YouTube Data API key
+- API Ninjas API key, if required by the backend
 
 ### Installation
 
-1. **Clone the repository**
+#### 1. Clone the repository
+
 ```bash
-git clone https://github.com/nirnit-13/RasoiMitra-Web-App.git
+git clone https://github.com/manohar-mayank/RasoiMitra-Web-App.git
 cd RasoiMitra-Web-App
 ```
 
-2. **Install backend dependencies**
+#### 2. Install backend dependencies
+
 ```bash
 cd backend
 npm install
 ```
 
-3. **Set up environment variables**
+#### 3. Configure environment variables
 
-Create a `.env` file in the `backend/` directory:
+Create a `.env` file inside the `backend/` directory:
+
 ```env
 PORT=3000
 SPOONACULAR_API_KEY=your_spoonacular_api_key
-NINJA_API_KEY=your_ninja_api_key
+NINJA_API_KEY=your_api_ninjas_key
 YOUTUBE_API_KEY=your_youtube_api_key
 ```
 
-4. **Add your logo**
+> Never upload your `.env` file or API keys to GitHub.
 
-Place your `rasoimitra-logo.png` file in `frontend/images/` directory.
+#### 4. Start the backend server
 
-### Getting API Keys
-
-#### Spoonacular API
-1. Visit [Spoonacular API](https://spoonacular.com/food-api)
-2. Sign up for a free account
-3. Copy your API key from the dashboard
-4. Free tier: 150 requests/day
-
-#### YouTube Data API v3
-1. Go to [Google Cloud Console](https://console.cloud.google.com/)
-2. Create a new project
-3. Enable "YouTube Data API v3"
-4. Create credentials (API Key)
-5. Copy the API key
-
-#### API Ninjas (Optional)
-1. Visit [API Ninjas](https://api-ninjas.com/)
-2. Sign up and get your API key
-3. Used as backup for nutrition data
-
-### Running the Application
-
-1. **Start the backend server**
 ```bash
-cd backend
 npm start
 ```
 
-You should see:
-```
-🚀 RasoiMitra backend running on http://localhost:3000
-⚠️  Free tier limit: 150 requests/day
-```
+The backend should start on:
 
-2. **Access the application**
-
-Open your browser and navigate to:
-```
+```text
 http://localhost:3000
 ```
+
+#### 5. Open the application
+
+Open the application in your browser:
+
+```text
+http://localhost:3000
+```
+
+## 🔑 Getting API Keys
+
+### Spoonacular API
+
+1. Visit the [Spoonacular API](https://spoonacular.com/food-api).
+2. Create an account.
+3. Generate an API key.
+4. Add the key to your `.env` file.
+
+### YouTube Data API v3
+
+1. Open the [Google Cloud Console](https://console.cloud.google.com/).
+2. Create or select a project.
+3. Enable **YouTube Data API v3**.
+4. Create an API key.
+5. Add the key to your `.env` file.
+
+### API Ninjas
+
+1. Visit [API Ninjas](https://api-ninjas.com/).
+2. Create an account.
+3. Generate an API key.
+4. Add it to your `.env` file.
 
 ## 📖 Usage Guide
 
 ### Browsing Recipes
-1. Click "Start Cooking" on the landing page
-2. Browse popular recipes on the home page
-3. Click any recipe card to view details
+
+1. Open the landing page.
+2. Click **Start Cooking**.
+3. Browse popular recipes.
+4. Select a recipe card to view its details.
 
 ### Searching Recipes
-1. Use the search bar in the navigation
-2. Type recipe name or ingredients
-3. Press Enter or click the search button
-4. Browse the search results
+
+1. Use the search bar.
+2. Enter a recipe name, ingredient, or cuisine.
+3. Press Enter or click the search button.
+4. Explore the displayed search results.
 
 ### Viewing Recipe Details
-1. Click on any recipe card
-2. View ingredients, instructions, and nutrition
-3. Watch the embedded video tutorial
-4. Click the heart to save the recipe
+
+1. Select any recipe.
+2. View ingredients and cooking instructions.
+3. Check nutritional information.
+4. Watch the embedded cooking tutorial.
+5. Click the heart icon to save the recipe.
 
 ### Managing Liked Recipes
-1. Click the heart icon on any recipe
-2. Navigate to "Liked Recipes" in the navbar
-3. View all your saved recipes
-4. Click the heart again to unlike
 
-## 🎨 Design Features
+1. Click the heart icon on a recipe.
+2. Open the **Liked Recipes** page.
+3. View your saved recipes.
+4. Click the heart icon again to remove a recipe.
 
-### Color Palette
-- Primary Pink: `#ff6a88`
-- Primary Orange: `#ff9a56`
-- Light Background: `#ffecd2` to `#fcb69f`
-- Accent: `#fff8f0` to `#ffe0e9`
+## 🔒 Security and Best Practices
 
-### Typography
-- Font Family: Poppins (Google Fonts)
-- Weights: 300 (Light), 400 (Regular), 600 (Semi-Bold), 700 (Bold)
+- API keys are stored in environment variables.
+- The `.env` file is excluded through `.gitignore`.
+- API requests are handled through the backend.
+- Sensitive credentials are not exposed in frontend code.
+- Environment variables should be configured separately during deployment.
 
-### Animations
-- Fade-in effects on page load
-- Hover animations on cards and buttons
-- Floating logo animation
-- Heart beat animation on like
-- Smooth transitions throughout
+Before pushing code to GitHub, verify that the `.env` file is not being tracked:
 
-## 🔒 Security
-
-### API Key Protection
-- API keys stored in `.env` file
-- `.gitignore` prevents committing `.env`
-- Backend serves as proxy to hide keys from frontend
-- Never expose API keys in client-side code
-
-### Best Practices
 ```bash
-# Always verify before pushing to Git
-git status  # Should NOT show .env file
+git status
 ```
+
+## 📡 API Endpoints
+
+| Endpoint | Method | Description |
+|---|---|---|
+| `/api/popular-recipes` | GET | Fetch popular recipes |
+| `/api/search?query=paneer` | GET | Search recipes by query |
+| `/api/recipe/:id` | GET | Fetch detailed recipe information |
+| `/api/liked` | GET | Fetch liked recipes |
+| `/api/liked/:id` | POST | Add a recipe to the liked list |
+| `/api/liked/:id` | DELETE | Remove a recipe from the liked list |
+
+## 🎨 Design Highlights
+
+- Warm food-inspired color palette
+- Responsive recipe cards
+- Animated landing page
+- Floating food emoji effects
+- Smooth page transitions
+- Interactive buttons and heart animations
+- Separate CSS files for better maintainability
+- Mobile-friendly layout
 
 ## 🐛 Troubleshooting
 
-### Common Issues
+### Recipes are not loading
 
-**Issue: Recipes not loading**
-- Check if backend is running (`npm start`)
-- Verify API keys in `.env` file
-- Check console for error messages
-- Spoonacular free tier: 150 requests/day
+- Make sure the backend server is running.
+- Check the API keys in the `.env` file.
+- Check the browser console for errors.
+- Verify that the API request limits have not been exceeded.
 
-**Issue: "API quota exceeded"**
-- Wait 24 hours for quota reset
-- Or create new Spoonacular account
-- Or upgrade to paid plan
+### API quota exceeded
 
-**Issue: Videos not playing**
-- Check YouTube API key validity
-- Verify API is enabled in Google Cloud Console
-- Some videos may have embedding restrictions
+- Wait until the API quota resets.
+- Check the API provider’s usage dashboard.
+- Use another valid API key if available.
 
-**Issue: PowerShell script execution error**
-```powershell
-# Run as Administrator
-Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
-```
+### Videos are not playing
 
-**Issue: Module not found**
+- Verify the YouTube API key.
+- Make sure YouTube Data API v3 is enabled.
+- Some videos may have embedding restrictions.
+
+### Module not found
+
+Run:
+
 ```bash
 cd backend
 npm install
 ```
 
-## 📊 API Endpoints
+### PowerShell execution error
 
-### Backend Routes
+If PowerShell blocks npm scripts, run:
 
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/api/popular-recipes` | GET | Get 12 popular recipes |
-| `/api/search?query=paneer` | GET | Search recipes by query |
-| `/api/recipe/:id` | GET | Get detailed recipe info with nutrition & video |
-| `/api/liked` | GET | Get all liked recipes |
-| `/api/liked/:id` | POST | Add recipe to liked list |
-| `/api/liked/:id` | DELETE | Remove recipe from liked list |
+```powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+## 🚀 Deployment
+
+The frontend is deployed using Vercel.
+
+### Frontend Deployment
+
+1. Push the project to GitHub.
+2. Import the repository into Vercel.
+3. Set the Root Directory to:
+
+```text
+frontend
+```
+
+4. Select **Other** as the framework preset.
+5. Leave the build command empty.
+6. Deploy the project.
+
+### Important Deployment Notes
+
+- Use lowercase folder names such as `css`, `images`, and `js`.
+- Make sure file paths match the exact filename and capitalization.
+- Do not expose API keys in frontend files.
+- Configure backend environment variables separately on the backend hosting platform.
 
 ## 🎯 Future Enhancements
 
-- [ ] User authentication system
-- [ ] MySQL database for persistent storage
+- [ ] User authentication
+- [ ] Database integration for persistent user preferences
 - [ ] Recipe ratings and reviews
 - [ ] Shopping list generation
-- [ ] Meal planning feature
+- [ ] Meal planning
+- [ ] Recipe categories and advanced filters
 - [ ] Print recipe functionality
-- [ ] Recipe categories and filters
-- [ ] Social sharing options
-- [ ] Dark mode support
-- [ ] Recipe upload by users
+- [ ] Social sharing
+- [ ] Dark mode
+- [ ] User recipe uploads
 
-## 📝 Development
+## 📝 Development Practices
 
-### Code Style
 - ES6+ JavaScript
-- Async/await for API calls
+- Async/await for API requests
 - Arrow functions
 - Template literals
 - Modular CSS structure
-
-### File Organization
-- Separate CSS files for each page
-- Separate JS files for each page
-- Shared styles in `common.css`
-- API logic in backend server
+- Separate JavaScript files for each page
+- Shared styles through `common.css`
+- Backend-based API integration
+- Environment-based configuration
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please follow these steps:
+Contributions are welcome.
 
-1. Fork the repository: [RasoiMitra-Web-App](https://github.com/nirnit-13/RasoiMitra-Web-App)
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+To contribute:
+
+1. Fork the repository.
+2. Create a new feature branch:
+
+```bash
+git checkout -b feature/your-feature
+```
+
+3. Make your changes.
+4. Commit your changes:
+
+```bash
+git commit -m "Add your feature"
+```
+
+5. Push the branch:
+
+```bash
+git push origin feature/your-feature
+```
+
+6. Open a Pull Request.
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the MIT License.
 
 ## 👏 Acknowledgments
 
-- **Spoonacular API** for recipe and nutrition data
-- **YouTube Data API** for video tutorials
-- **API Ninjas** for additional nutrition data
-- **Google Fonts** for Poppins font family
-- All contributors and users of RasoiMitra
+- Spoonacular API for recipe and nutritional data
+- YouTube Data API for cooking tutorials
+- API Ninjas for additional nutritional information
+- Google Fonts for typography resources
 
 ## 📧 Contact
 
-For questions or support:
-- Create an issue on [GitHub](https://github.com/nirnit-13/RasoiMitra-Web-App/issues)
-- Repository: [RasoiMitra-Web-App](https://github.com/nirnit-13/RasoiMitra-Web-App)
+For questions, suggestions, or issues, please open an issue in the repository:
+
+[Create an Issue](https://github.com/manohar-mayank/RasoiMitra-Web-App/issues)
 
 ## 🌟 Show Your Support
 
-If you like this project, please give it a ⭐ on [GitHub](https://github.com/nirnit-13/RasoiMitra-Web-App)!
+If you find this project useful, consider giving it a ⭐ on GitHub.
 
----
+<div align="center">
 
-**Made with ❤️ for food lovers everywhere**
+Made with ❤️ for food lovers.
 
 **Happy Cooking! 🍳**
+
+</div>
