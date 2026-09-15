@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:3000/api';
+const API_BASE = 'https://rasoimitra-web-app-1.onrender.com/api';
 const recipeGrid = document.getElementById('recipe-grid');
 const loader = document.getElementById('loader');
 const navSearchInput = document.getElementById('nav-search-input');

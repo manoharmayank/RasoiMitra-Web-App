@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:3000/api';
+const API_BASE = 'https://rasoimitra-web-app-1.onrender.com/api';
 const loader = document.getElementById('loader');
 const recipeDetails = document.getElementById('recipe-details');
 const errorMessage = document.getElementById('error-message');
